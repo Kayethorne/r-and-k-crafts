@@ -1,0 +1,171 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #093517;
+  color: #333;
+}
+
+header {
+  background-color: #fceeea;
+  color: #ff6f61;
+  padding: 60px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  text-size-adjust: 20px;
+}
+
+header h1 {
+  font-size: 4rem; /* You can increase this if needed */
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #093517;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  size: 10cm;
+}
+
+nav a {
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff6f61; 
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fceeea;
+  color:#ff6f61;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #093517;
+  color: white;
+}
+
+.logo {
+  height: auto;
+  max-width: 150px;
+  width: 100%;
+}
+
+.products-section {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #fff;
+}
+
+.products-section h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #093517;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background-color: #fceeea;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+  background-color: white;
+}
+
+.product-card h3 {
+  margin: 15px 0 10px;
+  color: #ff6f61;
+}
+
+.product-card p {
+  font-size: 0.95em;
+  color: #333;
+}
+
+/* Contact Buttons */
+.contact-links a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  background-color: #093517;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.contact-links a:hover {
+  background-color: #0c4520;
+}
+
+.contact-links i {
+  margin-right: 8px;
+}
+
+.about {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #fff;
+  color: #093517;
+}
+
+.featured-products {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #fceeea;
+}
+
+.featured-products h2 {
+  color: #093517;
+  margin-bottom: 20px;
+}
+
+.logo {
+  transition: transform 0.4s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.contact-links a {
+  /* Existing styles */
+  transition: all 0.3s ease;
+}
+
+.contact-links a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+nav a {
+  transition: color 0.3s ease;
+}
